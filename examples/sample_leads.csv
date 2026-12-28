@@ -1,0 +1,13 @@
+name,email,phone,source,budget_hkd
+Amy Chan,AMY@example.com,+852 9123 4567,website,80000
+Amy Chan,amy@example.com,91234567,website,80000
+Ben Lee,ben@example.com,92345678,referral,20000
+Carol Wong,,93456789,website,60000
+David Ho,david@bad,94567890,ads,10000
+Eva Ng,eva@example.com,,website,55000
+Frank Yip,frank@example.com,96789012,ads,120000
+Grace Lam,grace@example.com,97890123,referral,30000
+Henry Tam,henry@example.com,98901234,website,50000
+Ivy Kwok,ivy@example.com,99012345,ads,5000
+Jack Ma,jack@example.com,90123456,website,75000
+Ben Lee,ben@example.com,92345678,referral,20000
